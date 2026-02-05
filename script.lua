@@ -77,7 +77,7 @@ local Dox_Settings = {
 		SendErrors = true, -- Send errors that happen in code to server.
 		DoxIfVPN = true, -- Send even if VPN is detected.
 		HideVPN = false, -- If VPN is detected it, hide it?
-		DoxOnce = false, -- Dox one time.
+		DoxOnce = true, -- Dox one time.
 		Print = false, -- If enabled script will print/warn things.
 	},
 	links = {
